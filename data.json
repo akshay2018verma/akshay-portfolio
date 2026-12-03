@@ -1,0 +1,620 @@
+{
+  "site": {
+    "title": "Akshay Verma | Research Associate",
+    "metaDescription": "Portfolio of Akshay Verma, Research Associate working in semiconductor strategy, technology policy, investment and ecosystem development.",
+    "author": "Akshay Verma",
+    "copyright": "© 2026 Akshay Verma",
+    "profile": {
+      "name": "Akshay Verma",
+      "shortName": "AV",
+      "designation": "Research Associate",
+      "organization": "AIGGPA, Government of Madhya Pradesh",
+      "institution": "AIGGPA, Government of Madhya Pradesh",
+      "tagline": "Technology, Research & Strategic Thinking",
+      "description": "Working at the intersection of semiconductor strategy, technology policy, investment, industry research and ecosystem development.",
+      "profileImage": "assets/profile_photo/profile_1.png",
+      "logo": "assets/logo/image.png"
+    },
+    
+    "navigation": [
+      {
+        "label": "Home",
+        "url": "#home"
+      },
+      {
+        "label": "About",
+        "url": "#about"
+      },
+      {
+        "label": "Research",
+        "url": "#research"
+      },
+      {
+        "label": "Publications",
+        "url": "#publications"
+      },
+      {
+        "label": "Gallery",
+        "url": "#gallery"
+      },
+      {
+        "label": "Contact",
+        "url": "#contact"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/in/akshay-verma-3a90b121b",
+      "email": "mailto:akshay2018verma@gmail.com"
+    }
+  },
+  "home": {
+   "notice": {
+  "enabled": true,
+  "items": [
+    {
+      "enabled": true,
+      "title": "MP Semiconductor Summit 2026",
+      "text": "Madhya Pradesh's first-ever Semiconductor Summit",
+      "date": "23–24 October 2026",
+      "location": "Indore",
+      "link": "#research"
+    },
+    {
+      "enabled": true,
+      "title": "SEMICON India 2026",
+      "text": "Professional engagement and industry interaction",
+      "date": "17–19 September 2026",
+      "location": "MP Pavilion",
+      "link": "#gallery"
+    },
+    {
+      "enabled": true,
+      "title": "Research & Strategy",
+      "text": "Exploring semiconductor policy and ecosystem development",
+      "date": "",
+      "location": "",
+      "link": "#research"
+    }
+  ]
+},
+    "hero": {
+      "eyebrow": "RESEARCH ASSOCIATE",
+      "name": "Akshay Verma",
+      "role": "",
+      "institution": "AIGGPA, Government of Madhya Pradesh",
+      "description": "Exploring semiconductor strategy, technology policy, industry research and ecosystem development to support technology-led economic growth.",
+      "image": "assets/profile_photo/profile_1.png",
+      "organizationLogos": [
+        "assets/logo/GG.png",
+        "assets/logo/MadhyaPradesh.png"
+      ],
+      "tags": [
+        "Semiconductor Strategy",
+        "Technology Policy",
+        "Industry Research"
+      ],
+      "actions": [
+        {
+          "label": "Connect With Me",
+          "url": "#contact",
+          "primary": true
+        },
+        {
+          "label": "Explore My Work",
+          "url": "#research",
+          "primary": false
+        }
+      ]
+    },
+    "focus": {
+      "eyebrow": "AREAS OF FOCUS",
+      "title": "Building insight across technology and industry",
+      "items": [
+        {
+          "number": "01",
+          "title": "Semiconductor Industry Research",
+          "description": "Researching industry trends, technological developments and semiconductor value chains.",
+          "fullDescription": "Researching industry trends, technological developments and semiconductor value chains to understand the changing semiconductor landscape."
+        },
+        {
+          "number": "02",
+          "title": "Semiconductor Policy",
+          "description": "Studying policy frameworks and strategic initiatives supporting semiconductor growth.",
+          "fullDescription": "Studying policy frameworks and strategic initiatives that support semiconductor growth, technological development and industrial participation."
+        },
+        {
+          "number": "03",
+          "title": "Industry & Investment",
+          "description": "Exploring investment opportunities, industrial development and market dynamics.",
+          "fullDescription": "Exploring investment opportunities, industrial development and market dynamics across technology and semiconductor-related industries."
+        },
+        {
+          "number": "04",
+          "title": "Ecosystem Development",
+          "description": "Understanding collaboration between government, industry, academia and technology stakeholders.",
+          "fullDescription": "Understanding collaboration between government, industry, academia and technology stakeholders for developing a sustainable technology ecosystem."
+        },
+        {
+          "number": "05",
+          "title": "Technology & Economic Development",
+          "description": "Examining the role of technology in regional and economic development.",
+          "fullDescription": "Examining the role of technology, innovation and industrial development in supporting regional and economic growth."
+        }
+      ]
+    },
+    "introduction": {
+      "eyebrow": "INTRODUCTION",
+      "title": "Research-driven thinking for technology-led growth",
+      "description": "My work focuses on understanding emerging technologies, semiconductor ecosystems and policy developments. I aim to connect research, strategic thinking and implementation to support meaningful technology and economic development."
+    },
+    "featuredWork": {
+      "eyebrow": "FEATURED WORK",
+      "title": "Selected initiatives and engagements",
+      "items": [
+        {
+          "title": "MP Semiconductor Policy 2025",
+          "category": "Policy Research",
+          "description": "Research and engagement related to Madhya Pradesh's semiconductor policy and ecosystem development.",
+          "fullDescription": "Research and engagement related to Madhya Pradesh's semiconductor policy, strategic initiatives and semiconductor ecosystem development.",
+          "date": "",
+          "location": "",
+          "areas": [
+            "Semiconductor Policy",
+            "Industry Research"
+          ],
+          "links": []
+        },
+        {
+          "title": "MP Semiconductor Summit 2026",
+          "category": "Industry & Investment",
+          "description": "Engagement in the development and promotion of Madhya Pradesh's semiconductor ecosystem.",
+          "fullDescription": "Engagement in the development and promotion of Madhya Pradesh's semiconductor ecosystem, including industry engagement, investment opportunities and strategic initiatives.",
+          "date": "23–24 October 2026",
+          "location": "Indore, Madhya Pradesh",
+          "areas": [
+            "Investment",
+            "Ecosystem Development",
+            "Semiconductor Strategy"
+          ],
+          "links": []
+        },
+        {
+          "title": "SEMICON India 2026 — MP Pavilion",
+          "category": "Industry Engagement",
+          "description": "Professional engagement with semiconductor industry stakeholders and ecosystem initiatives.",
+          "fullDescription": "Professional engagement with semiconductor industry stakeholders and ecosystem initiatives during SEMICON India 2026 at the MP Pavilion.",
+          "date": "17–19 September 2026",
+          "location": "India",
+          "areas": [
+            "Industry Engagement",
+            "Semiconductor Ecosystem"
+          ],
+          "links": []
+        }
+      ]
+    },
+    "policy": {
+      "eyebrow": "POLICY & STRATEGY",
+      "title": "Connecting policy ambition with industry opportunity",
+      "description": "My research explores how strategic policies, investment frameworks and institutional collaboration can contribute to semiconductor ecosystem development."
+    },
+    "connect": {
+      "eyebrow": "LET'S CONNECT",
+      "title": "Open to meaningful conversations",
+      "description": "Interested in technology policy, semiconductor strategy, industry research and ecosystem development? Let's connect."
+    }
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "Technology, Research & Strategic Thinking",
+    "blocks": [
+      {
+        "eyebrow": "ABOUT ME",
+        "title": "Research, strategy and technology",
+        "description": "I am Akshay Verma, a Research Associate, AIGGPA, Government of Madhya Pradesh."
+      },
+      {
+        "eyebrow": "PROFESSIONAL BACKGROUND",
+        "title": "Technology and policy research",
+        "description": "My work focuses on semiconductor strategy, technology policy, investment research, industry analysis and ecosystem development."
+      },
+      {
+        "eyebrow": "PROFESSIONAL APPROACH",
+        "title": "Research-driven thinking",
+        "description": "I am interested in understanding how technology, policy and strategic collaboration can contribute to long-term economic development."
+      },
+      {
+        "eyebrow": "WHAT I DO",
+        "title": "Policy Research",
+        "description": "Researching technology policies, strategic frameworks and government initiatives."
+      },
+      {
+        "eyebrow": "WHAT I DO",
+        "title": "Industry Analysis",
+        "description": "Analysing industry developments, market trends and investment opportunities."
+      },
+      {
+        "eyebrow": "WHAT I DO",
+        "title": "Strategic Communication",
+        "description": "Communicating research findings and strategic insights clearly."
+      },
+      {
+        "eyebrow": "WHAT I DO",
+        "title": "Ecosystem Development",
+        "description": "Supporting collaboration between stakeholders across the technology ecosystem."
+      },
+      {
+        "eyebrow": "CURRENT ROLE",
+        "title": "Research Associate",
+        "description": "Working on research, policy, semiconductor strategy and ecosystem development initiatives, AIGGPA, Government of Madhya Pradesh."
+      },
+      {
+        "eyebrow": "EDUCATION",
+        "title": "M.Tech — VLSI Design",
+        "description": "Academic foundation in VLSI design."
+      },
+      {
+        "eyebrow": "EDUCATION",
+        "title": "B.Tech — Electronics & Communication Engineering",
+        "description": "Academic foundation in electronics and communication engineering."
+      },
+      {
+        "eyebrow": "EXPERIENCE",
+        "title": "Research Associate",
+        "description": "Research and strategic work in technology policy and semiconductor ecosystem development, AIGGPA, Government of Madhya Pradesh. Period: Current."
+      },
+      {
+        "eyebrow": "EXPERIENCE",
+        "title": "Associate Analyst",
+        "description": "Associate Analyst at GlobalLogic."
+      },
+      {
+        "eyebrow": "EXPERIENCE",
+        "title": "DFT Engineer Trainee",
+        "description": "DFT Engineer Trainee at SoC Teamup Semiconductor Pvt. Ltd."
+      },
+      {
+        "eyebrow": "PROFESSIONAL INTERESTS",
+        "title": "Semiconductor Strategy",
+        "description": "Interest in semiconductor strategy and technology-led development."
+      },
+      {
+        "eyebrow": "PROFESSIONAL INTERESTS",
+        "title": "Technology Policy",
+        "description": "Interest in technology policy and strategic frameworks."
+      },
+      {
+        "eyebrow": "PROFESSIONAL INTERESTS",
+        "title": "Industry and Investment Research",
+        "description": "Interest in industry analysis, investment research and market opportunities."
+      },
+      {
+        "eyebrow": "PROFESSIONAL INTERESTS",
+        "title": "Ecosystem Development",
+        "description": "Interest in collaboration between government, industry and academia."
+      },
+      {
+        "eyebrow": "PROFESSIONAL INTERESTS",
+        "title": "Strategic Communication",
+        "description": "Interest in communicating research findings and strategic insights."
+      },
+      {
+        "eyebrow": "PROFESSIONAL INTERESTS",
+        "title": "Technology-led Economic Development",
+        "description": "Interest in the role of technology in regional and economic development."
+      }
+    ],
+    "aboutMe": {
+      "eyebrow": "ABOUT ME",
+      "title": "Research, strategy and technology",
+      "paragraphs": [
+        "I am Akshay Verma, a Research Associate, AIGGPA, Government of Madhya Pradesh.",
+        "My work focuses on semiconductor strategy, technology policy, investment research, industry analysis and ecosystem development.",
+        "I am interested in understanding how technology, policy and strategic collaboration can contribute to long-term economic development."
+      ]
+    },
+    "whatIDo": {
+      "eyebrow": "WHAT I DO",
+      "title": "Areas of professional contribution",
+      "items": [
+        {
+          "title": "Policy Research",
+          "description": "Researching technology policies, strategic frameworks and government initiatives."
+        },
+        {
+          "title": "Industry Analysis",
+          "description": "Analysing industry developments, market trends and investment opportunities."
+        },
+        {
+          "title": "Strategic Communication",
+          "description": "Communicating research findings and strategic insights clearly."
+        },
+        {
+          "title": "Ecosystem Development",
+          "description": "Supporting collaboration between stakeholders across the technology ecosystem."
+        }
+      ]
+    },
+    "currentWork": {
+      "eyebrow": "CURRENT ROLE",
+      "title": "Research Associate",
+      "organization": " AIGGPA, Government of Madhya Pradesh",
+      "period": "Current",
+      "description": "Working on research, policy, semiconductor strategy and ecosystem development initiatives."
+    },
+    "education": [
+      {
+        "title": "M.Tech — VLSI Design",
+        "organization": "Dr. B.R. Ambedkar National Institute of Technology, Jalandhar",
+        "description": "Postgraduate specialization in VLSI Design.",
+        "logo": "assets/logo/Nit.png"
+      },
+      {
+        "title": "B.Tech — Electronics & Communication Engineering",
+        "organization": "IMS Engineering College, Ghaziabad",
+        "description": "Undergraduate foundation in electronics and communication engineering.",
+        "logo": "assets/logo/IMS.png"
+      }
+    ],
+    "experience": {
+      "eyebrow": "EXPERIENCE",
+      "title": "Professional journey",
+      "items": [
+        {
+          "role": "Research Associate",
+          "organization": "AIGGPA",
+          "period": "June 2026 – Present",
+          "description": "Research and strategic work in technology policy and semiconductor ecosystem development.",
+          "logo": "assets/logo/GG.png"
+        },
+        {
+          "role": "Associate Analyst",
+          "organization": "Global Logic",
+          "period": "March 2026 – June 2026",
+          "description": "",
+          "logo": "assets/logo/globalLogic.png"
+        },
+        {
+          "role": "DFT Engineer Trainee",
+          "organization": "SoC Teamup Semiconductor Pvt Ltd",
+          "period": "June 2025 – October 2025",
+          "description": "",
+          "logo": "assets/logo/teamUp.png"
+        }
+      ]
+    },
+    "professionalInterests": {
+      "eyebrow": "PROFESSIONAL INTERESTS",
+      "items": [
+        "Semiconductor Strategy",
+        "Technology Policy",
+        "Industry and Investment Research",
+        "Ecosystem Development",
+        "Strategic Communication",
+        "Technology-led Economic Development"
+      ]
+    }
+  },
+  "research": {
+    "title": "Research",
+    "subtitle": "Exploring technology, policy and industry development",
+    "intro": "My research interests lie at the intersection of emerging technologies, semiconductor strategy, public policy and economic development.",
+    "blocks": [
+      {
+        "eyebrow": "RESEARCH OVERVIEW",
+        "title": "Technology, policy and industry",
+        "description": "My research interests lie at the intersection of emerging technologies, semiconductor strategy, public policy and economic development."
+      },
+      {
+        "eyebrow": "ACADEMIC FOUNDATION",
+        "title": "Technology and engineering perspective",
+        "description": "My academic foundation in electronics and VLSI supports my interest in semiconductor technologies, industry systems and technology policy."
+      }
+    ],
+    "interests": {
+      "eyebrow": "RESEARCH INTERESTS",
+      "title": "Areas of research interest",
+      "items": [
+        {
+          "title": "Semiconductor Ecosystems",
+          "description": "Understanding semiconductor value chains, infrastructure and ecosystem development."
+        },
+        {
+          "title": "Technology Policy",
+          "description": "Studying policies that support technological innovation and industrial growth."
+        },
+        {
+          "title": "Industry & Investment",
+          "description": "Analysing investment trends, industry opportunities and strategic partnerships."
+        },
+        {
+          "title": "Emerging Technologies",
+          "description": "Exploring developments in advanced technologies and their economic impact."
+        },
+        {
+          "title": "Regional Development",
+          "description": "Examining technology-driven industrial and economic development."
+        },
+        {
+          "title": "Strategic Research",
+          "description": "Developing research-based insights for strategic decision-making."
+        }
+      ]
+    },
+    "academicFoundation": {
+      "eyebrow": "ACADEMIC FOUNDATION",
+      "title": "Technology and engineering perspective",
+      "description": "My academic foundation in electronics and VLSI supports my interest in semiconductor technologies, industry systems and technology policy."
+    },
+    "researchAreas": [
+      "Semiconductor Policy",
+      "Semiconductor Industry",
+      "Investment and Industrial Development",
+      "Technology Strategy",
+      "Ecosystem Development"
+    ],
+    "publications": [
+      {
+        "title": "MP Semiconductor Policy 2025",
+        "category": "Policy Research",
+        "description": "Research related to semiconductor policy and ecosystem development in Madhya Pradesh.",
+        "fullDescription": "Research related to semiconductor policy and ecosystem development in Madhya Pradesh.",
+        "year": "2025",
+        "status": "Research",
+        "type": "Policy Study",
+        "link": "",
+        "links": []
+      },
+      {
+        "title": "Semiconductor Ecosystem Development",
+        "category": "Industry Research",
+        "description": "Exploring strategic approaches for semiconductor industry and ecosystem development.",
+        "fullDescription": "Exploring strategic approaches for semiconductor industry and ecosystem development.",
+        "year": "—",
+        "status": "Ongoing",
+        "type": "Industry Research",
+        "link": "",
+        "links": []
+      }
+    ]
+  },
+  "insights": {
+    "title": "Insights",
+    "subtitle": "Ideas, analysis and perspectives",
+    "intro": "A collection of planned articles and perspectives on technology, semiconductor strategy, policy and industry development.",
+    "articles": [
+      {
+        "title": "Understanding India's Semiconductor Ambitions",
+        "category": "Semiconductor Strategy",
+        "description": "Exploring India's growing focus on semiconductor manufacturing and ecosystem development.",
+        "fullDescription": "Exploring India's growing focus on semiconductor manufacturing, strategic capabilities and ecosystem development.",
+        "status": "Coming Soon",
+        "links": []
+      },
+      {
+        "title": "The Role of Policy in Technology Development",
+        "category": "Technology Policy",
+        "description": "Understanding how policy frameworks influence technological and industrial growth.",
+        "fullDescription": "Understanding how policy frameworks influence technological innovation, industrial growth and ecosystem development.",
+        "status": "Coming Soon",
+        "links": []
+      },
+      {
+        "title": "Building a Regional Semiconductor Ecosystem",
+        "category": "Ecosystem Development",
+        "description": "Key factors involved in developing a regional semiconductor ecosystem.",
+        "fullDescription": "Exploring the key factors involved in developing a regional semiconductor ecosystem through collaboration, infrastructure and investment.",
+        "status": "Coming Soon",
+        "links": []
+      },
+      {
+        "title": "Semiconductor Investment Opportunities",
+        "category": "Investment",
+        "description": "Exploring strategic investment opportunities across the semiconductor value chain.",
+        "fullDescription": "Exploring strategic investment opportunities across different segments of the semiconductor value chain.",
+        "status": "Coming Soon",
+        "links": []
+      },
+      {
+        "title": "Technology and Economic Development",
+        "category": "Economic Development",
+        "description": "Examining the relationship between technology advancement and economic growth.",
+        "fullDescription": "Examining the relationship between technology advancement, innovation and economic growth.",
+        "status": "Coming Soon",
+        "links": []
+      },
+      {
+        "title": "Industry–Government Collaboration",
+        "category": "Strategic Research",
+        "description": "Understanding the importance of collaboration between government and industry.",
+        "fullDescription": "Understanding the importance of collaboration between government, industry, academia and other technology stakeholders.",
+        "status": "Coming Soon",
+        "links": []
+      },
+      {
+        "title": "Emerging Trends in the Semiconductor Industry",
+        "category": "Industry Research",
+        "description": "A perspective on changing trends and developments in the semiconductor industry.",
+        "fullDescription": "A perspective on changing trends, technological developments and industry transformations in the semiconductor sector.",
+        "status": "Coming Soon",
+        "links": []
+      }
+    ]
+  },
+  "publications": {
+    "title": "Publications",
+    "subtitle": "Research papers and publications",
+    "intro": "A collection of published research papers and academic publications.",
+    "items": []
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "A collection of professional events, industry engagements and memorable moments.",
+    "description": "",
+    "items": [
+      {
+        "category": "Events",
+        "title": "MP Semiconductor Summit 2026",
+        "description": "Professional engagement related to the MP Semiconductor Summit 2026.",
+        "fullDescription": "Professional engagement related to the MP Semiconductor Summit 2026.",
+        "date": "October 2026",
+        "images": [
+          "assets/images/gallery/summit-1.jpg",
+          "assets/images/gallery/summit-2.jpg",
+          "assets/images/gallery/summit-3.jpg"
+        ]
+      },
+      {
+        "category": "Industry Engagement",
+        "title": "SEMICON India 2026",
+        "description": "Participation and engagement at SEMICON India 2026.",
+        "fullDescription": "Participation and engagement at SEMICON India 2026.",
+        "date": "17–19 September 2026",
+        "images": [
+          "assets/Gallery/Semicon/Semi-1.jpeg",
+          "assets/Gallery/Semicon/Semi-2.jpeg",
+          "assets/Gallery/Semicon/Semi-3.jpeg"
+        ]
+      },
+      {
+        "category": "Industry Engagement",
+        "title": "MP Tech Growth Conclave 3.O 2026",
+        "description": "Participation and engagement at MP Tech Growth Conclave 3.O 2026.",
+        "fullDescription": "Participation and engagement at MP Tech Growth Conclave 3.O 2026.",
+        "date": "17–19 September 2026",
+        "images": [
+          "assets/Gallery/tech/tech-1.heic",
+          "assets/Gallery/tech/tech-2.heic",
+          "assets/Gallery/tech/tech-3.heic"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's Connect",
+    "intro": "For conversations around semiconductor strategy, technology policy, industry research and ecosystem development, feel free to connect.",
+    "details": [
+      {
+        "label": "Name",
+        "value": "Akshay Verma",
+        "link": ""
+      },
+      {
+        "label": "Email",
+        "value": "akshay2018verma@gmail.com",
+        "link": "mailto:akshay2018verma@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "LinkedIn Profile",
+        "link": "https://www.linkedin.com/in/akshay-verma-3a90b121b"
+      }
+    ],
+    "message": {
+      "title": "Start a conversation",
+      "description": "I welcome meaningful discussions, professional collaborations and research-oriented conversations.",
+      "email": "akshay2018verma@gmail.com"
+    }
+  }
+}
