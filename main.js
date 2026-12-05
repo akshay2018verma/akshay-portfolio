@@ -52,11 +52,12 @@ function safeURL(value = "") {
 
   if (!url) return "#";
 
+  const normalizedURL = url.replace(/ /g, "%20");
   const allowedURL =
     /^(#|(?:\.{0,2}\/)?[a-zA-Z0-9_\-./%]+\.[a-zA-Z0-9]+$|\/|https?:\/\/|mailto:|tel:)/i;
 
-  return allowedURL.test(url)
-    ? escapeHTML(url)
+  return allowedURL.test(normalizedURL)
+    ? escapeHTML(normalizedURL)
     : "#";
 }
 
@@ -1297,6 +1298,7 @@ function createGalleryCard(item = {}, index = 0) {
             item.title || "Gallery image"
           )}"
           data-images="${encodeData(images)}"
+          data-current-index="0"
           loading="lazy"
         />
 
@@ -1357,6 +1359,7 @@ function initializeGallerySlideshows() {
       window.setTimeout(() => {
         delete image.dataset.triedPaths;
         image.src = safeURL(images[index]);
+        image.dataset.currentIndex = String(index);
         image.classList.remove("is-changing");
 
         if (counter) {
@@ -1462,9 +1465,13 @@ function openCard(card) {
   }
 
   if (item.modalType === "gallery") {
+    const currentIndex = Number(
+      $(".gallery-slide-image", card)?.dataset.currentIndex
+    );
+
     openGallery(
       toArray(item.images),
-      0,
+      Number.isInteger(currentIndex) ? currentIndex : 0,
       item.title || "Gallery"
     );
   } else {

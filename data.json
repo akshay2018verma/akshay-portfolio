@@ -55,15 +55,15 @@
       "enabled": true,
       "title": "MP Semiconductor Summit 2026",
       "text": "Madhya Pradesh's first-ever Semiconductor Summit",
-      "date": "23–24 October 2026",
+      "date": "",
       "location": "Indore",
-      "link": "#research"
+      "link": "#gallery"
     },
     {
       "enabled": true,
       "title": "SEMICON India 2026",
       "text": "Professional engagement and industry interaction",
-      "date": "17–19 September 2026",
+      "date": "",
       "location": "MP Pavilion",
       "link": "#gallery"
     },
@@ -73,7 +73,7 @@
       "text": "Exploring semiconductor policy and ecosystem development",
       "date": "",
       "location": "",
-      "link": "#research"
+      "link": "#gallery"
     }
   ]
 },
@@ -559,9 +559,17 @@
         "fullDescription": "Professional engagement related to the MP Semiconductor Summit 2026.",
         "date": "October 2026",
         "images": [
-          "assets/images/gallery/summit-1.jpg",
-          "assets/images/gallery/summit-2.jpg",
-          "assets/images/gallery/summit-3.jpg"
+          "assets/Gallery/MP_Summit/MP_Summit 01.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 02.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 03.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 04.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 05.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 06.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 07.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 08.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 09.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 10.jpeg",
+          "assets/Gallery/MP_Summit/MP_Summit 11.jpeg"
         ]
       },
       {
@@ -571,9 +579,21 @@
         "fullDescription": "Participation and engagement at SEMICON India 2026.",
         "date": "17–19 September 2026",
         "images": [
-          "assets/Gallery/Semicon/Semi-1.jpeg",
-          "assets/Gallery/Semicon/Semi-2.jpeg",
-          "assets/Gallery/Semicon/Semi-3.jpeg"
+          "assets/Gallery/Semicon_India/Semi-india 01.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 02.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 03.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 04.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 05.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 06.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 07.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 08.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 09.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 10.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 11.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 12.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 13.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 14.jpeg",
+          "assets/Gallery/Semicon_India/Semi-india 15.jpeg"
         ]
       },
       {
@@ -583,9 +603,11 @@
         "fullDescription": "Participation and engagement at MP Tech Growth Conclave 3.O 2026.",
         "date": "17–19 September 2026",
         "images": [
-          "assets/Gallery/tech/tech-1.heic",
-          "assets/Gallery/tech/tech-2.heic",
-          "assets/Gallery/tech/tech-3.heic"
+          "assets/Gallery/Tech_Growth/Tech_growth 01.jpeg",
+          "assets/Gallery/Tech_Growth/Tech_growth 02.jpeg",
+          "assets/Gallery/Tech_Growth/Tech_growth 03.jpeg",
+          "assets/Gallery/Tech_Growth/Tech_growth 04.jpeg",
+          "assets/Gallery/Tech_Growth/Tech_growth 05.jpeg"
         ]
       }
     ]
